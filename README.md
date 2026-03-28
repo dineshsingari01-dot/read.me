@@ -1,7 +1,8 @@
 # Data Structure Assignment
 
-Name: YOUR NAME  
-Roll Number: YOUR ROLL NUMBER  
+Name: singari.dinesh  
+Roll Number: 58
+PRN:250200200
 Course: Introduction to Data Structure  
 
 ## Description
