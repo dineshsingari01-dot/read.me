@@ -1,6 +1,6 @@
 # Data Structure Assignment
 
-Name: singari.dinesh  
+Name: s.Dinesh  
 Roll Number: 58
 PRN:250200200
 Course: Introduction to Data Structure  
